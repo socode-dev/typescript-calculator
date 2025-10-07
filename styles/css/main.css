@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100dvh;
+  background-color: black;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+}
+body main {
+  width: 70%;
+  max-width: 600px;
+  height: auto;
+  border: 1px solid #fff;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+body main input {
+  width: 100%;
+  text-align: right;
+  padding: 10px;
+  font-size: 2em;
+  border-radius: 8px 8px 0 0;
+  background-color: rgb(5, 5, 5);
+  border: 0.05em solid white;
+  color: white;
+}
+body main .button-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.8em;
+  padding: 10px;
+}
+body main .button-container button {
+  padding-block: 0.85em;
+  border-radius: 0.85em;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+body main .button-container button:hover {
+  opacity: 0.9;
+}
+body main .button-container button:active {
+  scale: 0.8;
+}
+body main .button-container button:not(.number) {
+  background-color: rgb(247, 183, 8);
+  border: 1px solid rgb(5, 5, 5);
+  border-top: none;
+  box-shadow: 0 1px 1px 2px rgb(247, 183, 8);
+}
+body main .button-container button:not(.yellow) {
+  background-color: rgb(5, 5, 5);
+  color: white;
+  border: 1px solid rgb(5, 5, 5);
+  box-shadow: 0 1px 1px 2px rgb(247, 183, 8);
+}
+body main .button-container button:last-child {
+  grid-column: span 2;
+}
+
+/*# sourceMappingURL=main.css.map */
